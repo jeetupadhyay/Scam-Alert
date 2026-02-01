@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Diya 💖</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Comic Sans MS', cursive;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+img {
+    width: 260px;
+    animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+
+button {
+    padding: 12px 28px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    margin: 15px;
+}
+
+.yes {
+    background: #ff2f6e;
+    color: white;
+}
+
+.no {
+    background: #444;
+    color: white;
+    position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+</audio>
+
+<div class="container" id="box">
+    <h1>Diya 💕</h1>
+    <p>
+        Every smile of yours feels like my favorite song.<br>
+        Every moment with you feels like magic ✨<br><br>
+        Will you be my Valentine? 💖
+    </p>
+
+    <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" alt="boy with roses">
+
+    <br>
+    <button class="yes" onclick="yesClick()">Yes ❤️</button>
+    <button class="no" id="noBtn">No 💔</button>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", () => {
+    const x = Math.random() * (window.innerWidth - 150);
+    const y = Math.random() * (window.innerHeight - 150);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+
+function yesClick() {
+    document.getElementById("box").innerHTML = `
+        <h1>I knew it 😍</h1>
+        <p>
+            Diya, you just made my heart the happiest place on earth 💕<br>
+            This Valentine’s Day is ours forever 🌹
+        </p>
+        <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif" alt="hugging">
+    `;
+}
+</script>
+
+</body>
+</html>
+[11:14 PM, 1/31/2026] Jeet: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Diya 💖</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff5f9e, #ffc371);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Comic Sans MS', cursive;
+    overflow: hidden;
+    color: white;
+}
+
+.container {
+    text-align: center;
+    z-index: 2;
+}
+
+h1 {
+    font-size: 34px;
+}
+
+p {
+    font-size: 20px;
+    min-height: 70px;
+}
+
+img {
+    width: 260px;
+    animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+
+button {
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    margin: 15px;
+}
+
+.yes {
+    background: #ff2f6e;
+    color: white;
+}
+
+.no {
+    background: #333;
+    color: white;
+    position: absolute;
+}
+
+/* Floating hearts */
+.heart {
+    position: absolute;
+    bottom: -20px;
+    font-size: 20px;
+    animation: rise 6s linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes rise {
+    from { transform: translateY(0); opacity: 1; }
+    to { transform: translateY(-100vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Romantic Music -->
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mp3">
+</audio>
+
+<div class="container" id="box">
+    <h1>Diya 💕</h1>
+    <p id="typing"></p>
+
+    <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif">
+
+    <br>
+    <button class="yes" onclick="yesClick()">Yes ❤️</button>
+    <button class="no" id="noBtn">No 💔</button>
+</div>
+
+<script>
+// Typing animation
+const text = "From the moment you came into my life, Diya ✨\nEvery heartbeat chose you.\nWill you be my Valentine? 💖";
+let i = 0;
+function typeText() {
+    if (i < text.length) {
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeText, 50);
+    }
+}
+typeText();
+
+// No button runs
+const noBtn = document.getElementById("noBtn");
+noBtn.addEventListener("mouseover", () => {
+    noBtn.style.left = Math.random() * (window.innerWidth - 120) + "px";
+    noBtn.style.top = Math.random() * (window.innerHeight - 120) + "px";
+});
+
+// Yes click
+function yesClick() {
+    document.getElementById("box").innerHTML = `
+        <h1>Forever Us 💞</h1>
+        <p>
+            Diya, you didn’t just say yes…<br>
+            You made my world complete 💖<br>
+            Happy Valentine’s Day 🌹
+        </p>
+        <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif">
+    `;
+}
+
+// Floating hearts
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 15 + "px";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+}, 400);
+</script>
+
+</body>
+</html>
